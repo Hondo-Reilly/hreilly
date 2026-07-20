@@ -43,7 +43,7 @@ export default function Resume() {
         <div className={styles.summary}>
           <h2>SUMMARY</h2>
           <ul>
-            <li>Texas A&M Junior studying Manufacturing and Mechanical Engineering Technology (MMET)</li>
+            <li>Texas A&M Senior studying Manufacturing and Mechanical Engineering Technology</li>
             <li>Broad experience working in software startups and manufacturing.</li>
             <li>Energetic, fast learner with strong communication skills</li>
           </ul>
@@ -76,10 +76,10 @@ export default function Resume() {
             </h2>
 
             <h3>Engineering</h3>
-            <p>AutoDesk Inventor, AutoDesk Fusion 360, OnShape</p>
+            <p>SolidWorks, AutoDesk Inventor, Fusion 360, OnShape, MathCAD</p>
 
             <h3 style={{ marginTop: '0.5rem' }}>Manufacturing / Machining</h3>
-            <p>CAM, Milling, Lathe, 3D Printing</p>
+            <p>CAM, Milling, Lathe, 3D Printing, Sheet Metal Fabrication</p>
 
             <h3 style={{ marginTop: '0.5rem' }}>Front-End Development</h3>
             <p>HTML, CSS, JavaScript, React, ThreeJS, Electron, Tailwind CSS</p>
@@ -95,10 +95,17 @@ export default function Resume() {
             <h2>EXPERIENCE</h2>
 
             <ExperienceItem 
-              title="Research Assistant for MMET 380"
+              title=" Completion Tooling Engineering Intern"
+              date="May '26 - Aug '26"
+              company="Halliburton"
+              description="Automated design and verification calculations for completion tooling using MathCAD, internal tools, and Artificial Intelligence, replacing manual workflows."
+            />
+
+            <ExperienceItem 
+              title="Research and Teaching Assistant for MMET 380"
               date="Jan '26 - Present"
               company="Texas A&M"
-              description="Designing and creating standardized laboratory procedures for Computer-Aided Manufacturing coursework under the direction of Dr. Wayne Hung."
+              description="Created standardized CAM lab procedures under Dr. Wayne Hung; assisted with labs and grading."
             />
 
             <ExperienceItem 
@@ -110,16 +117,9 @@ export default function Resume() {
 
             <ExperienceItem 
               title="Full Stack Developer"
-              date="Jan '23 - Aug '23"
-              company="SnapOrder"
-              description="Worked directly with founder as sole developer to determine requirements; designed and developed website, APIs, and databases from scratch."
-            />
-
-            <ExperienceItem 
-              title="Front-End Developer"
-              date="Jun '22 - Dec '22"
-              company="Name Dibs"
-              description="Designed and programmed start-up’s website. Daily interaction with CEO and Lead Programmer provided exposure to business strategy, design optimization, and marketing."
+              date="Jun '22 - Aug '23"
+              company="SnapOrder & Name Dibs"
+              description="Worked closely with founders at early-stage startups to ship production software—designed and built websites, APIs, and databases from scratch while collaborating daily with leadership on product, design, and business strategy."
             />
 
             <ExperienceItem 

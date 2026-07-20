@@ -3,12 +3,32 @@ import modTechLab from '../assets/ModTechLabs.png';
 import nameDibs from '../assets/NameDibs.png';
 import snapOrder from '../assets/SnapOrder.png';
 import usConec from '../assets/usConec.png';
+import halliburton from '../assets/halliburton.png';
+import tamu from '../assets/tamu.png';
 
 export default function Experience() {
     return (
         <div className={styles.experience}>
             <div id="experience" className={styles.autoScrollPoint}></div>
             <h1 className={styles.experienceTitle}>Experience</h1>
+
+            <ExperienceItem 
+                title="Completion Tooling Engineering Intern"
+                time="May 2026 - August 2026"
+                company="Halliburton"
+                description="Automated design and verification calculations for completion tooling using MathCAD, internal tools, and Artificial Intelligence, replacing manual workflows."
+                img={halliburton}
+            />
+
+            <ExperienceItem 
+                title="Research and Teaching Assistant for MMET 380"
+                time="January 2026 - Present"
+                company="Texas A&M"
+                description="Designed and created standardized laboratory procedures for Computer-Aided Manufacturing coursework under the direction of Dr. Wayne Hung. Assisted with lab sessions and grading assignments for students."
+                img={tamu}
+                imgBackground="#500000"
+                imgContain
+            />
 
             <ExperienceItem 
                 title="Engineering Intern"
@@ -52,12 +72,16 @@ function ExperienceItem({
     company,
     description,
     img,
+    imgBackground,
+    imgContain,
 }: {
     title: string;
     time: string;
     company: string;
     description: string;
-    img: string;
+    img?: string;
+    imgBackground?: string;
+    imgContain?: boolean;
 }) {
     return (
         <div className={styles.experienceItem}>
@@ -68,7 +92,14 @@ function ExperienceItem({
                 <p>{description}</p>
             </div>
 
-            <img className={styles.experienceItemImage} src={img} alt={title} />
+            {img && (
+                <img
+                    className={`${styles.experienceItemImage}${imgContain ? ` ${styles.experienceItemImageContain}` : ''}`}
+                    src={img}
+                    alt={title}
+                    style={imgBackground ? { backgroundColor: imgBackground } : undefined}
+                />
+            )}
         </div>
     )
 }
