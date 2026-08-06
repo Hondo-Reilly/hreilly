@@ -102,7 +102,7 @@ export default function Resume() {
             />
 
             <ExperienceItem 
-              title="Research and Teaching Assistant for MMET 380"
+              title="Research and Teaching Assistant"
               date="Jan '26 - Present"
               company="Texas A&M"
               description="Created standardized CAM lab procedures under Dr. Wayne Hung; assisted with labs and grading."
