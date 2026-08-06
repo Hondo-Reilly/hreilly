@@ -20,7 +20,7 @@ ul {
 .headshot {
     border-radius: 9999px;
     aspect-ratio: 1/1;
-    object-fit: contain;
+    object-fit: cover;
 
     max-width: 300px;
     width: 80%;

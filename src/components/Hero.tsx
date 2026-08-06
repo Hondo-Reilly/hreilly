@@ -1,5 +1,5 @@
 import styles from '../css/Hero.module.css';
-import headshot from '../assets/headshot.png';
+import headshot from '../assets/profile-photo.png';
 import resumePdf from '../assets/Hondo-Reilly-Resume.pdf';
 
 export default function Hero() {
@@ -10,7 +10,7 @@ export default function Hero() {
                 <h3>Hello, I'm</h3>
                 <h1>Hondo Reilly</h1>
                 <ul>
-                    <li>Texas A&M Junior studying Manufacturing and Mechanical Engineering Technology (MMET) </li>
+                    <li>Texas A&M Senior studying Manufacturing and Mechanical Engineering Technology (MMET) </li>
                     <li>Broad experience working in software startups and manufacturing.</li>
                     <li>Energetic, fast learner with strong communication skills.</li>
                 </ul>
