@@ -71,6 +71,11 @@
         &:nth-child(odd) {
             direction: rtl;
         }
+
+        /* Keep Latin text LTR so trailing punctuation doesn't jump lines */
+        & > * {
+            direction: ltr;
+        }
     }
 
     .experienceItemHeader {
