@@ -43,6 +43,27 @@
     left: 0;
 }
 
+.links {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 0.5rem;
+
+    padding-bottom: 1rem;
+
+    a {
+        padding: 0.4rem 1rem;
+        border: 2px solid black;
+        border-radius: 9999px;
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    a:first-child {
+        background: black;
+        color: white;
+    }
+}
+
 .appliedSkills {
     display: flex;
     flex-flow: row wrap;
