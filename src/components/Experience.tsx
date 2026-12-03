@@ -16,15 +16,15 @@ export default function Experience() {
                 title="Completion Tooling Engineering Intern"
                 time="May 2026 - August 2026"
                 company="Halliburton"
-                description="Automated design and verification calculations for completion tooling using MathCAD, internal tools, and Artificial Intelligence, replacing manual workflows."
+                description="Automated mandrel design calculations in Mathcad, cutting engineering time by about 60%. Rebuilt the Smart Thread and Universal Mandrel calculations with overall-length logic and automated validation; initial validation data estimated $42–$430 in material savings per mandrel. Standardized the 19AC non-FEA SOST design calculator around centralized inputs, guided program selection and a built-in performance envelope, with documentation ready for API audits. Also worked with a design engineer on an automated Mathcad verification tool that uses AI-generated test cases, reviewed by engineers before use."
                 img={halliburton}
             />
 
             <ExperienceItem 
-                title="Research and Teaching Assistant for MMET 380"
+                title="Research & Teaching Assistant, Manufacturing Lab"
                 time="January 2026 - Present"
                 company="Texas A&M"
-                description="Designed and created standardized laboratory procedures for Computer-Aided Manufacturing coursework under the direction of Dr. Wayne Hung. Assisted with lab sessions and grading assignments for students."
+                description="Wrote standardized laboratory procedures for metrology and GD&T under Dr. Wayne Hung. Teach two lab sections of MMET 380 (Computer-Aided Manufacturing), coaching students through CAM and machining and grading their lab reports."
                 img={tamu}
                 imgBackground="#500000"
                 imgContain
@@ -34,7 +34,7 @@ export default function Experience() {
                 title="Engineering Intern"
                 time="May 2025 - August 2025"
                 company="US Conec"
-                description="Designed and implemented DfM-focused machine guarding for injection molding presses to preserve safe operator access and enable fast changeovers through modular design."
+                description="Designed and implemented modular guarding, with part capture and containment, around each press's sprue-picker robot for a fleet of 200 injection molding presses. The design keeps operators safe without getting in their way, preserving operator access and allowing fast mold changeovers."
                 img={usConec}
             />
 

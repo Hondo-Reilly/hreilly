@@ -1,0 +1,107 @@
+{
+  "name": "Hondo Reilly",
+  "title": "MMET Engineering Student",
+  "contact": {
+    "email": "hondoreilly@gmail.com",
+    "phone": "(512) 968-3251",
+    "website": "hondoreilly.com"
+  },
+  "summary": {
+    "heading": "SUMMARY",
+    "items": [
+      "Texas A&M Senior studying Manufacturing and Mechanical Engineering Technology",
+      "Engineering experience spanning design, completion tooling, manufacturing, CAM, DfM, and software development"
+    ]
+  },
+  "education": {
+    "heading": "EDUCATION",
+    "items": [
+      {
+        "name": "Texas A&M University",
+        "lines": [
+          "B.S. in Manufacturing and Mechanical Engineering Technology",
+          " ",
+          "Class of ‘27 | 4.00 GPA",
+          "Dean’s List"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "heading": "SKILLS",
+    "groups": [
+      {
+        "name": "Engineering",
+        "items": "SolidWorks, Autodesk Inventor, Fusion 360, Onshape, MathCAD"
+      },
+      {
+        "name": "Manufacturing / Machining",
+        "items": "CAM, Milling, Lathe, 3D Printing, Sheet Metal Fabrication"
+      },
+      {
+        "name": "Front-End Development",
+        "items": "HTML, CSS, JavaScript, React, Three.js, Electron, Tailwind CSS"
+      },
+      {
+        "name": "Back-End Development",
+        "items": "Node.js, Express, MongoDB, C#, Python, OpenRouter"
+      },
+      {
+        "name": "Additional",
+        "items": "Unity Game Engine, Photoshop, Illustrator, InDesign"
+      }
+    ]
+  },
+  "experience": {
+    "heading": "EXPERIENCE",
+    "items": [
+      {
+        "title": "Completion Tooling Engineering Intern",
+        "company": "Halliburton",
+        "date": "May '26 - Aug '26",
+        "description": "Automated completion-tooling design and verification calculations in Mathcad, leveraging AI to generate and validate test cases and replace manual engineering workflows."
+      },
+      {
+        "title": "Research and Teaching Assistant",
+        "company": "Texas A&M",
+        "date": "Jan '26 - Present",
+        "description": "Developing standardized CAM and GD&T laboratory procedures under Dr. Wayne Hung; assisting with lab instruction and grading."
+      },
+      {
+        "title": "Engineering Intern",
+        "company": "US Conec",
+        "date": "May '25 - Aug '25",
+        "description": "Designed and implemented DfM-focused machine guarding for injection molding presses to preserve safe operator access and enable fast changeovers through modular design."
+      },
+      {
+        "title": "Full Stack Developer",
+        "company": "SnapOrder & Name Dibs",
+        "date": "Jun '22 - Aug '23",
+        "description": "Worked closely with founders at early-stage startups to ship production software—designed and built websites, APIs, and databases from scratch while collaborating daily with leadership on product, design, and business strategy."
+      },
+      {
+        "title": "QA & UI Design Intern",
+        "company": "Mod Tech Labs",
+        "date": "May '21 - Aug '21",
+        "description": "Conducted quality assurance testing, designed user interfaces, and documented existing Python code for the artificial intelligence start-up’s mobile and web applications."
+      }
+    ]
+  },
+  "activities": {
+    "heading": "ACTIVITIES",
+    "items": [
+      {
+        "title": "Theta Chi",
+        "company": "Vice President of Health & Safety",
+        "date": "Feb '24 - Present",
+        "description": "Developed and executed risk-management strategy and delivered safety training to all members."
+      },
+      {
+        "title": "Robomasters",
+        "company": "Standard Robot Team",
+        "date": "Sept '24 - May '26",
+        "description": "Researched, designed, and manufactured hardware for robot competition in the U.S. and China."
+      }
+    ]
+  }
+}

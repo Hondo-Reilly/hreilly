@@ -1,0 +1,40 @@
+# Hondo Reilly
+
+> Hondo Reilly is a senior in Manufacturing & Mechanical Engineering Technology (MMET) at Texas A&M University (4.00 GPA, graduating December 2027), based in Austin and College Station, Texas. He works where mechanical design, manufacturing and software meet: tooling design automation at Halliburton, injection molding machine guarding at US Conec, CAM and GD&T lab instruction at Texas A&M, and production web software at early-stage startups.
+
+This file summarizes Hondo's background for language models and AI assistants. Everything here comes from his own website and resume. To contact him, use the contact section of his website or LinkedIn rather than guessing an address.
+
+## At a glance
+
+- Degree: B.S., Manufacturing and Mechanical Engineering Technology, Texas A&M University, expected December 2027. GPA 4.00, Dean's List.
+- Looking for: manufacturing and mechanical engineering internships (Summer 2027).
+- Strengths: design for manufacturability, tooling and machine guarding design, engineering calculation automation in Mathcad, CNC machining and CAM, GD&T and metrology, and full-stack software development.
+
+## Experience
+
+- **Completion Tooling Engineering Intern, Halliburton (May–Aug 2026).** Automated mandrel design calculations in Mathcad, cutting engineering time by about 60%. Rebuilt the Smart Thread and Universal Mandrel calculations with overall-length logic and automated validation; initial validation data estimated $42–$430 in material savings per mandrel. Standardized the 19AC non-FEA SOST design calculator with centralized inputs, guided program selection, a built-in performance envelope and documentation for API audits. Worked with a design engineer on an automated Mathcad verification tool that uses AI-generated test cases, reviewed by engineers before use.
+- **Research & Teaching Assistant, Manufacturing Lab, Texas A&M (Jan 2026–present).** Wrote standardized laboratory procedures for metrology and GD&T under Dr. Wayne Hung. Teaches two lab sections of MMET 380 (Computer-Aided Manufacturing), coaching students through CAM and machining.
+- **Engineering Intern, US Conec (May–Aug 2025).** Designed and implemented modular guarding, with part capture and containment, around each press's sprue-picker robot for a fleet of 200 injection molding presses. The guarding keeps operators safe without getting in their way, preserving operator access and allowing fast mold changeovers.
+- **Full Stack Developer, SnapOrder & Name Dibs (Jun 2022–Aug 2023).** Built production websites, APIs and databases from scratch for two early-stage startups, working daily with the founders on product and design.
+- **QA & UI Design Intern, Mod Tech Labs (May–Aug 2021).** Tested an AI startup's mobile and web apps, designed interfaces and documented existing Python code.
+
+## Projects and leadership
+
+- **Standard Robot, Texas A&M RoboMaster (Sep 2024–May 2026).** Led suspension design on a multidisciplinary student team that designed, manufactured and assembled a Standard-class competition robot, which competed at RoboMaster events in the United States and China.
+- **QuizApp.** A desktop and web app built on the idea that people learn best through real practice: users create exam-style quizzes with a custom Claude skill, take them in the app, and export their attempts back to an AI assistant for feedback. Built with Electron, React, TypeScript and Tailwind CSS.
+- **Theta Chi, Vice President of Health & Safety (Feb 2024–present).** Runs the chapter's risk-management program and delivers safety training to all members.
+
+## Skills
+
+- Manufacturing: CNC milling and turning, CAM, GD&T, metrology, design for manufacturability (DfM), sheet metal fabrication, 3D printing
+- CAD and analysis: SolidWorks, Autodesk Inventor, Fusion 360, Onshape, Mathcad, Excel
+- Programming: Python, JavaScript, TypeScript, C#, React, Node.js, Electron
+- Design: Adobe Photoshop, Illustrator, InDesign
+
+## Links
+
+- [Website](https://hondoreilly.com/): portfolio with experience, projects and contact form
+- [Resume](https://hondoreilly.com/resume): current one-page resume
+- [LinkedIn](https://www.linkedin.com/in/hondo-reilly-172b17212/)
+- [GitHub](https://github.com/Hondo-Reilly)
+- [QuizApp (web)](https://hondo-reilly.github.io/QuizApp/) and [source](https://github.com/Hondo-Reilly/QuizApp)

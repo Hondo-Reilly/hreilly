@@ -1,106 +1,117 @@
 {
   "name": "Hondo Reilly",
-  "title": "MMET Engineering Student",
-  "contact": {
-    "email": "hondoreilly@gmail.com",
-    "phone": "(512) 968-3251",
-    "website": "hondoreilly.com"
-  },
+  "tagline": "Manufacturing & Mechanical Engineering Technology · Texas A&M University",
+  "contact": [
+    "Austin, TX",
+    "(512) 968-3251",
+    "hondoreilly@gmail.com",
+    "hondoreilly.com",
+    "linkedin.com/in/hondo-reilly-172b17212"
+  ],
   "summary": {
-    "heading": "SUMMARY",
-    "items": [
-      "Texas A&M Senior studying Manufacturing and Mechanical Engineering Technology",
-      "Engineering experience spanning design, completion tooling, manufacturing, CAM, DfM, and software development"
-    ]
+    "heading": "Summary",
+    "text": "Tooling design and manufacturing engineering experience spanning Mathcad design automation, injection molding machine guarding and hands-on CNC machining."
   },
   "education": {
-    "heading": "EDUCATION",
+    "heading": "Education",
     "items": [
       {
-        "name": "Texas A&M University",
-        "lines": [
-          "B.S. in Manufacturing and Mechanical Engineering Technology",
-          " ",
-          "Class of ‘27 | 4.00 GPA",
-          "Dean’s List"
-        ]
+        "school": "Texas A&M University",
+        "location": "College Station, TX",
+        "date": "Expected Dec 2027",
+        "details": "B.S., Manufacturing and Mechanical Engineering Technology · GPA 4.00 / 4.00 · Dean's List"
       }
     ]
   },
+  "sections": [
+    {
+      "heading": "Experience",
+      "items": [
+        {
+          "title": "Completion Tooling Engineering Intern",
+          "org": "Halliburton",
+          "date": "May 2026 – Aug 2026",
+          "bullets": [
+            "Automated mandrel design calculations in Mathcad, cutting engineering time by about 60%. Rebuilt the Smart Thread and Universal Mandrel calculations with overall-length logic and automated validation; initial validation data estimated $42–$430 in material savings per mandrel.",
+            "Standardized the 19AC non-FEA SOST design calculator so engineers work from centralized inputs, guided program selection and a built-in performance envelope, with documentation ready for API audits.",
+            "Worked with a design engineer to build an automated Mathcad verification tool that uses AI-generated test cases. Engineers review the results before they are used in design."
+          ]
+        },
+        {
+          "title": "Engineering Intern",
+          "org": "US Conec",
+          "date": "May 2025 – Aug 2025",
+          "bullets": [
+            "Designed and implemented modular guarding with part capture and containment around each press's sprue-picker robot for a fleet of 200 injection molding presses. It keeps operators safe without getting in their way, preserving operator access and allowing fast mold changeovers."
+          ]
+        },
+        {
+          "title": "Research & Teaching Assistant, Manufacturing Lab",
+          "org": "Texas A&M",
+          "date": "Jan 2026 – Present",
+          "bullets": [
+            "Wrote standardized laboratory procedures for metrology and GD&T under Dr. Wayne Hung.",
+            "Teach two lab sections of MMET 380 (Computer-Aided Manufacturing), coaching students through CAM and machining and grading their lab reports."
+          ]
+        },
+        {
+          "title": "Full Stack Developer",
+          "org": "SnapOrder & Name Dibs",
+          "date": "Jun 2022 – Aug 2023",
+          "bullets": [
+            "Built production websites, APIs and databases from scratch for two early-stage startups, working daily with the founders on product and design."
+          ]
+        },
+        {
+          "title": "QA & UI Design Intern",
+          "org": "Mod Tech Labs",
+          "date": "May 2021 – Aug 2021",
+          "bullets": [
+            "Tested an AI startup's mobile and web apps, designed interfaces and documented the existing Python code."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Leadership & Projects",
+      "items": [
+        {
+          "title": "Texas A&M RoboMaster",
+          "org": "Standard Robot Team",
+          "date": "Sep 2024 – May 2026",
+          "bullets": [
+            "Designed and manufactured robot hardware for international competitions in the U.S. and China."
+          ]
+        },
+        {
+          "title": "Theta Chi",
+          "org": "Vice President of Health & Safety",
+          "date": "Feb 2024 – Present",
+          "bullets": [
+            "Run the chapter's risk-management program and deliver safety training to all members."
+          ]
+        }
+      ]
+    }
+  ],
   "skills": {
-    "heading": "SKILLS",
+    "heading": "Skills",
     "groups": [
       {
-        "name": "Engineering",
-        "items": "SolidWorks, Autodesk Inventor, Fusion 360, Onshape, MathCAD"
+        "name": "Manufacturing",
+        "items": "CNC milling & turning, CAM, GD&T, metrology, DfM, sheet metal fabrication, 3D printing"
       },
       {
-        "name": "Manufacturing / Machining",
-        "items": "CAM, Milling, Lathe, 3D Printing, Sheet Metal Fabrication"
+        "name": "CAD / Analysis",
+        "items": "SolidWorks, Autodesk Inventor, Fusion 360, Onshape, Mathcad, Excel"
       },
       {
-        "name": "Front-End Development",
-        "items": "HTML, CSS, JavaScript, React, Three.js, Electron, Tailwind CSS"
+        "name": "Programming",
+        "items": "Python, JavaScript, C#, React, Node.js"
       },
       {
-        "name": "Back-End Development",
-        "items": "Node.js, Express, MongoDB, C#, Python, OpenRouter"
-      },
-      {
-        "name": "Additional",
-        "items": "Unity Game Engine, Photoshop, Illustrator, InDesign"
-      }
-    ]
-  },
-  "experience": {
-    "heading": "EXPERIENCE",
-    "items": [
-      {
-        "title": "Completion Tooling Engineering Intern",
-        "company": "Halliburton",
-        "date": "May '26 - Aug '26",
-        "description": "Automated completion-tooling design and verification calculations in Mathcad, leveraging AI to generate and validate test cases and replace manual engineering workflows."
-      },
-      {
-        "title": "Research and Teaching Assistant",
-        "company": "Texas A&M",
-        "date": "Jan '26 - Present",
-        "description": "Developing standardized CAM and GD&T laboratory procedures under Dr. Wayne Hung; assisting with lab instruction and grading."
-      },
-      {
-        "title": "Engineering Intern",
-        "company": "US Conec",
-        "date": "May '25 - Aug '25",
-        "description": "Designed and implemented DfM-focused machine guarding for injection molding presses to preserve safe operator access and enable fast changeovers through modular design."
-      },
-      {
-        "title": "Full Stack Developer",
-        "company": "SnapOrder & Name Dibs",
-        "date": "Jun '22 - Aug '23",
-        "description": "Worked closely with founders at early-stage startups to ship production software—designed and built websites, APIs, and databases from scratch while collaborating daily with leadership on product, design, and business strategy."
-      },
-      {
-        "title": "QA & UI Design Intern",
-        "company": "Mod Tech Labs",
-        "date": "May '21 - Aug '21",
-        "description": "Conducted quality assurance testing, designed user interfaces, and documented existing Python code for the artificial intelligence start-up’s mobile and web applications."
-      }
-    ]
-  },
-  "activities": {
-    "heading": "ACTIVITIES",
-    "items": [
-      {
-        "title": "Theta Chi",
-        "company": "Vice President of Health & Safety",
-        "date": "Feb '24 - Present",
-        "description": "Developed and executed risk-management strategy and delivered safety training to all members."
-      },
-      {
-        "title": "Robomasters",
-        "company": "Standard Robot Team",
-        "date": "Sept '24 - May '26",
-        "description": "Researched, designed, and manufactured hardware for robot competition in the U.S. and China."
+        "name": "Design",
+        "items": "Adobe Photoshop, Illustrator, InDesign"
       }
     ]
   }

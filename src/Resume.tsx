@@ -1,21 +1,35 @@
-import { useRef } from 'react';
+import { Fragment, useRef } from 'react';
 import { useReactToPrint } from 'react-to-print';
 import resume from './data/resume.json';
 import styles from './css/Resume.module.css';
 
-function ExperienceItem({ title, date, company, description }: {
-  title: string;
-  date: string;
-  company: string;
-  description: string;
-}) {
+// Text like "[ADD: City, TX]" in resume.json renders as a marked blank
+// on screen, so unfinished fields are easy to spot before printing.
+function Text({ children }: { children: string }) {
+  const parts = children.split(/(\[ADD:[^\]]*\])/g);
   return (
-    <div className={styles.experienceItem}>
-      <div className={styles.experienceItemHeader}>
-        <h3>{title} | {company}</h3>
-        <p className={styles.date}>{date}</p>
-      </div>
-      <p className={styles.description}>{description}</p>
+    <>
+      {parts.map((part, i) =>
+        part.startsWith('[ADD:') ? (
+          <span key={i} className={styles.placeholder}>
+            {part.slice(5, -1).trim()}
+          </span>
+        ) : (
+          <Fragment key={i}>{part}</Fragment>
+        ),
+      )}
+    </>
+  );
+}
+
+function RoleHeader({ title, org, date }: { title: string; org: string; date: string }) {
+  return (
+    <div className={styles.roleHeader}>
+      <span>
+        <strong>{title}</strong>
+        <span className={styles.org}> · {org}</span>
+      </span>
+      <span className={styles.date}>{date}</span>
     </div>
   );
 }
@@ -25,87 +39,75 @@ export default function Resume() {
 
   const handlePrint = useReactToPrint({
     contentRef: printRef,
-    documentTitle: `${resume.name} Resume ${new Date().toLocaleDateString(undefined, { month: '2-digit', day: '2-digit', year: '2-digit' })}`,
+    documentTitle: `${resume.name} Resume`,
+    pageStyle: '@page { size: letter; margin: 0; }',
   });
 
   return (
-    <div className={styles.resumeContainer}>
+    <div className={styles.container}>
       <button onClick={handlePrint}>Print</button>
 
-      <div className={styles.resume} ref={printRef}>
-        <div className={styles.header}>
-          <div className={styles.titleBlock}>
-            <h1 className={styles.name}>{resume.name}</h1>
-            <h2 className={styles.title}>{resume.title}</h2>
-          </div>
-
-          <div className={styles.contact}>
-            <div className={styles.email}>{resume.contact.email}</div>
-            <div className={styles.phone}>{resume.contact.phone}</div>
-            <div className={styles.website}>{resume.contact.website}</div>
-          </div>
-        </div>
-
-        <div className={styles.summary}>
-          <h2>{resume.summary.heading}</h2>
-          <ul>
-            {resume.summary.items.map((item) => (
-              <li key={item}>{item}</li>
+      <div className={styles.page} ref={printRef}>
+        <header className={styles.header}>
+          <h1 className={styles.name}>{resume.name}</h1>
+          <p className={styles.tagline}>{resume.tagline}</p>
+          <p className={styles.contact}>
+            {resume.contact.map((item, i) => (
+              <Fragment key={item}>
+                {i > 0 && <span className={styles.sep}>·</span>}
+                <Text>{item}</Text>
+              </Fragment>
             ))}
-          </ul>
-        </div>
+          </p>
+        </header>
 
-        <div className={styles.mainContent}>
-          <div className={styles.leftColumn}>
-            <h2>{resume.education.heading}</h2>
+        <section>
+          <h2 className={styles.sectionHeading}>{resume.summary.heading}</h2>
+          <p className={styles.summary}>{resume.summary.text}</p>
+        </section>
 
-            {resume.education.items.map((school) => (
-              <div className={styles.school} key={school.name}>
-                <h3>{school.name}</h3>
-                {school.lines.map((line) => (
-                  <p key={line}>{line}</p>
-                ))}
+        <section>
+          <h2 className={styles.sectionHeading}>{resume.education.heading}</h2>
+          {resume.education.items.map((edu) => (
+            <div key={edu.school} className={styles.item}>
+              <div className={styles.roleHeader}>
+                <span>
+                  <strong>{edu.school}</strong>
+                  <span className={styles.org}>, {edu.location}</span>
+                </span>
+                <span className={styles.date}>{edu.date}</span>
+              </div>
+              <p className={styles.details}>{edu.details}</p>
+            </div>
+          ))}
+        </section>
+
+        {resume.sections.map((section) => (
+          <section key={section.heading}>
+            <h2 className={styles.sectionHeading}>{section.heading}</h2>
+            {section.items.map((item) => (
+              <div key={`${item.title}-${item.org}`} className={styles.item}>
+                <RoleHeader title={item.title} org={item.org} date={item.date} />
+                <ul className={styles.bullets}>
+                  {item.bullets.map((bullet) => (
+                    <li key={bullet}>
+                      <Text>{bullet}</Text>
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
+          </section>
+        ))}
 
-            <h2 style={{ marginTop: '1rem' }}>
-              {resume.skills.heading}
-            </h2>
-
-            {resume.skills.groups.map((group, index) => (
-              <div key={group.name}>
-                <h3 style={index > 0 ? { marginTop: '0.5rem' } : undefined}>{group.name}</h3>
-                <p>{group.items}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className={styles.rightColumn}>
-            <h2>{resume.experience.heading}</h2>
-
-            {resume.experience.items.map((item) => (
-              <ExperienceItem
-                key={`${item.title}-${item.company}`}
-                title={item.title}
-                date={item.date}
-                company={item.company}
-                description={item.description}
-              />
-            ))}
-
-            <h2 style={{ marginTop: '1rem' }}>{resume.activities.heading}</h2>
-
-            {resume.activities.items.map((item) => (
-              <ExperienceItem
-                key={`${item.title}-${item.company}`}
-                title={item.title}
-                date={item.date}
-                company={item.company}
-                description={item.description}
-              />
-            ))}
-          </div>
-        </div>
+        <section>
+          <h2 className={styles.sectionHeading}>{resume.skills.heading}</h2>
+          {resume.skills.groups.map((group) => (
+            <p key={group.name} className={styles.skill}>
+              <strong>{group.name}:</strong> {group.items}
+            </p>
+          ))}
+        </section>
       </div>
     </div>
   );
