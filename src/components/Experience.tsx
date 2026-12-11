@@ -16,7 +16,12 @@ export default function Experience() {
                 title="Completion Tooling Engineering Intern"
                 time="May 2026 - August 2026"
                 company="Halliburton"
-                description="Automated mandrel design calculations in Mathcad, cutting engineering time by about 60%. Rebuilt the Smart Thread and Universal Mandrel calculations with overall-length logic and automated validation; initial validation data estimated $42–$430 in material savings per mandrel. Standardized the 19AC non-FEA SOST design calculator around centralized inputs, guided program selection and a built-in performance envelope, with documentation ready for API audits. Also worked with a design engineer on an automated Mathcad verification tool that uses AI-generated test cases, reviewed by engineers before use."
+                description={[
+                    "Automated mandrel design calculations in Mathcad, cutting engineering time by about 60%.",
+                    "Rebuilt the Smart Thread and Universal Mandrel calculations with overall-length logic and automated validation; initial validation data estimated $42–$430 in material savings per mandrel.",
+                    "Standardized the 19AC non-FEA SOST design calculator around centralized inputs, guided program selection and a built-in performance envelope, with documentation ready for API audits.",
+                    "Worked with a design engineer on an automated Mathcad verification tool that uses AI-generated test cases, reviewed by engineers before use.",
+                ]}
                 img={halliburton}
             />
 
@@ -38,29 +43,32 @@ export default function Experience() {
                 img={usConec}
             />
 
-            <ExperienceItem 
-                title="Full Stack Developer"
-                time="January 2023 - August 2023"
-                company="SnapOrder"
-                description="Worked directly with founder as sole developer to determine requirements; designed and developed website, APIs, and databases from scratch."
-                img={snapOrder}
-            />
-
-            <ExperienceItem 
-                title="Front-End Developer"
-                time="June 2022 - December 2022"
-                company="Name Dibs"
-                description="Designed and programmed start-up’s website. Daily interaction with CEO and Lead Programmer provided exposure to business strategy, design optimization, and marketing."
-                img={nameDibs}
-            />
-
-            <ExperienceItem 
-                title="QA & UI Design Intern"
-                time="May 2021 - August 2021"
-                company="Mod Tech Labs"
-                description="Conducted quality assurance testing, designed user interfaces, and documented existing Python code for the artificial intelligence start-up’s mobile and web applications."
-                img={modTechLab}
-            />
+            <div className={styles.earlierGroup}>
+                <h3 className={styles.earlierTitle}>Earlier: Software Development</h3>
+                <div className={styles.earlierGrid}>
+                    <CompactItem
+                        title="Full Stack Developer"
+                        time="Jan 2023 - Aug 2023"
+                        company="SnapOrder"
+                        description="Sole developer working directly with the founder to set requirements; designed and built the website, APIs and databases from scratch."
+                        img={snapOrder}
+                    />
+                    <CompactItem
+                        title="Front-End Developer"
+                        time="Jun 2022 - Dec 2022"
+                        company="Name Dibs"
+                        description="Designed and programmed the startup's website, working daily with the CEO and lead programmer on strategy, design and marketing."
+                        img={nameDibs}
+                    />
+                    <CompactItem
+                        title="QA & UI Design Intern"
+                        time="May 2021 - Aug 2021"
+                        company="Mod Tech Labs"
+                        description="Tested the AI startup's mobile and web apps, designed interfaces and documented existing Python code."
+                        img={modTechLab}
+                    />
+                </div>
+            </div>
 
         </div>
     )
@@ -78,7 +86,7 @@ function ExperienceItem({
     title: string;
     time: string;
     company: string;
-    description: string;
+    description: string | string[];
     img?: string;
     imgBackground?: string;
     imgContain?: boolean;
@@ -89,7 +97,15 @@ function ExperienceItem({
             <div className={styles.experienceItemContent}>
                 <h2>{title} | {company}</h2>
                 <p className={styles.experienceItemTime}>{time}</p>
-                <p>{description}</p>
+                {Array.isArray(description) ? (
+                    <ul className={styles.experienceItemBullets}>
+                        {description.map((bullet) => (
+                            <li key={bullet}>{bullet}</li>
+                        ))}
+                    </ul>
+                ) : (
+                    <p>{description}</p>
+                )}
             </div>
 
             {img && (
@@ -100,6 +116,29 @@ function ExperienceItem({
                     style={imgBackground ? { backgroundColor: imgBackground } : undefined}
                 />
             )}
+        </div>
+    )
+}
+
+function CompactItem({
+    title,
+    time,
+    company,
+    description,
+    img,
+}: {
+    title: string;
+    time: string;
+    company: string;
+    description: string;
+    img: string;
+}) {
+    return (
+        <div className={styles.compactItem}>
+            <img className={styles.compactItemImage} src={img} alt={company} />
+            <h4>{title}</h4>
+            <p className={styles.compactItemMeta}>{company} · {time}</p>
+            <p className={styles.compactItemDescription}>{description}</p>
         </div>
     )
 }

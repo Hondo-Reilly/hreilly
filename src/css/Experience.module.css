@@ -54,13 +54,88 @@
         line-height: 1.25;
         padding-bottom: 0.5rem;
     }
+
+    p {
+        text-align: justify;
+        hyphens: auto;
+    }
 }
 
 .experienceItemTime {
     padding-bottom: 0.5rem;
 }
 
+.experienceItemBullets {
+    margin: 0;
+    padding-left: 1.25rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.earlierGroup {
+    width: 100%;
+    max-width: 640px;
+
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.earlierTitle {
+    font-size: 1.15rem;
+    padding-bottom: 1.25rem;
+}
+
+.earlierGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.compactItem {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+
+    h4 {
+        margin: 0.5rem 0 0 0;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+}
+
+.compactItemImage {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.12);
+}
+
+.compactItemMeta {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.compactItemDescription {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: justify;
+    hyphens: auto;
+}
+
 @media (min-width: 950px) {
+    .earlierGrid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+
+    .earlierGroup {
+        max-width: var(--app-max-width);
+    }
+
     .experienceItem {
         display: grid;
         grid-template-columns: 1fr 1fr;

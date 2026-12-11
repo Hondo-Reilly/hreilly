@@ -1,15 +1,16 @@
+import { Link } from 'react-router-dom';
 import styles from '../css/Nav.module.css';
 
 export default function Nav() {
   return (
     <nav className={styles.nav}>
         <div className={styles.navContainer}>
-            <h1 className={styles.navTitle}>Hondo Reilly</h1>
+            <h1 className={styles.navTitle}><Link to="/">Hondo Reilly</Link></h1>
             <div className={styles.navLinks}>
-                <a href="#about">About</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
+                <Link to="/#about">About</Link>
+                <Link to="/#experience">Experience</Link>
+                <Link to="/#projects">Projects</Link>
+                <Link to="/#contact">Contact</Link>
             </div>
             <div className={styles.socialLinks}>
                 <a

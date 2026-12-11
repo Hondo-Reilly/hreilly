@@ -20,6 +20,7 @@ This file summarizes Hondo's background for language models and AI assistants. E
 
 ## Projects and leadership
 
+- **Two-Stage Gearbox, MMET 463 final design project (Fall 2026).** On a team of three, designed a two-stage bevel and helical gearbox connecting a 2.5 hp engine governed at 3,800 rpm to a reciprocating air compressor, delivering 1,506 rpm through perpendicular, offset shafts and sized for a cyclic −175 to +585 lb·in compressor torque over a 10-year life. Hondo modeled every part and the assembly in CAD, produced the drawings, worked with teammates on the calculations, and 3D-printed a full-scale working prototype. Full write-up: https://hondoreilly.com/projects/gearbox
 - **Standard Robot, Texas A&M RoboMaster (Sep 2024–May 2026).** Led suspension design on a multidisciplinary student team that designed, manufactured and assembled a Standard-class competition robot, which competed at RoboMaster events in the United States and China.
 - **QuizApp.** A desktop and web app built on the idea that people learn best through real practice: users create exam-style quizzes with a custom Claude skill, take them in the app, and export their attempts back to an AI assistant for feedback. Built with Electron, React, TypeScript and Tailwind CSS.
 - **Theta Chi, Vice President of Health & Safety (Feb 2024–present).** Runs the chapter's risk-management program and delivers safety training to all members.

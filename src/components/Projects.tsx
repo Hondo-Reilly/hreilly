@@ -1,12 +1,7 @@
+import { Link } from 'react-router-dom';
 import styles from '../css/Projects.module.css';
 import ImageGrid from './ImageGrid';
-
-import standardCad from '../assets/standardCad.png';
-import standardSuspension from '../assets/standardSuspension.png';
-import standardReal from '../assets/standardReal.jpeg';
-import quizAppQuestion from '../assets/quizAppQuestion.png';
-import quizAppLibrary from '../assets/quizAppLibrary.png';
-import quizAppReview from '../assets/quizAppReview.png';
+import { projects, type Project } from '../data/projects';
 
 export default function Projects() {
     return (
@@ -14,68 +9,40 @@ export default function Projects() {
             <div id="projects" className={styles.autoScrollPoint}></div>
             <h1 className={styles.sectionTitle}>Projects</h1>
 
-            <Project
-                title="QuizApp"
-                description="Built a desktop and web app on the idea that learning happens best by applying skills through real practice. Users create exam-style quizzes with a custom Claude skill, take them in the app, then export their attempts back to Claude or ChatGPT to get feedback and tailor their next round of practice. Built with Electron, React, TypeScript, and Tailwind CSS."
-                images={[quizAppQuestion, quizAppLibrary, quizAppReview]}
-                links={[
-                    { label: 'Try it on the web', href: 'https://hondo-reilly.github.io/QuizApp/' },
-                    { label: 'GitHub', href: 'https://github.com/Hondo-Reilly/QuizApp' },
-                ]}
-            />
-
-            <Project
-                title="Standard Robot"
-                description="Worked on a multidisciplinary student team to design, manufacture, and assemble a Standard-class competition robot for the RoboMaster program. Led the suspension system design and collaborated with electrical and software teammates. Delivered an operational robot that competed at RoboMaster events in the United States and China."
-                images={[standardReal, standardCad, standardSuspension]}
-            />
+            {projects.map((project) => (
+                <ProjectSummary key={project.slug} project={project} />
+            ))}
         </div>
     )
 }
 
-function Project({
-    title,
-    description,
-    images,
-    links = [],
-    appliedSkills = [],
-}: {
-    title: string;
-    description: string;
-    images: string[];
-    links?: {
-        label: string;
-        href: string;
-    }[];
-    appliedSkills?: {
-        skillName: string;
-        color: string;
-    }[];
-}) {
+function ProjectSummary({ project }: { project: Project }) {
+    const links = project.links ?? [];
+    const detailPath = `/projects/${project.slug}`;
+
     return (
         <div className={styles.project}>
-            <h2>{title}</h2>
-            <p>{description}</p>
-            {links.length > 0 && (
+            <h2>
+                {project.details ? <Link to={detailPath}>{project.title}</Link> : project.title}
+            </h2>
+            <p>{project.summary}</p>
+            {(project.details || links.length > 0) && (
                 <div className={styles.links}>
+                    {project.details && (
+                        <Link to={detailPath}>Read the full write-up</Link>
+                    )}
                     {links.map((link) => (
                         <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
                     ))}
                 </div>
             )}
-            <ImageGrid images={images} />
+            {project.details ? (
+                <Link to={detailPath} className={styles.imageLink} aria-label={`${project.title}: read the full write-up`}>
+                    <ImageGrid images={project.images} alt={project.title} />
+                </Link>
+            ) : (
+                <ImageGrid images={project.images} alt={project.title} />
+            )}
         </div>
-    )
-}
-
-function AppliedSkill({
-    skillName,
-    color
-}: {
-    skillName: string;
-    color: string;
-}) {
-    return (
-        <div className={styles.appliedSkill} style={{ backgroundColor: color }}>{skillName}</div>
     )
 }
